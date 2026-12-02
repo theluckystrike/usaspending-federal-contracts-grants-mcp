@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/usaspending-federal-contracts-grants-mcp",
+  "title": "U.S. Federal Contracts, Grants & GovCon Spending MCP (USAspending)",
+  "description": "Live U.S. federal contracts, grants, agency budgets, top GovCon contractors, and NAICS spending from USAspending.gov (no API key).",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/usaspending-federal-contracts-grants-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://usaspending-federal-contracts-grants-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}

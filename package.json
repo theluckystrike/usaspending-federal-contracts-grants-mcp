@@ -1,0 +1,53 @@
+{
+  "name": "usaspending-federal-contracts-grants-mcp",
+  "version": "1.0.0",
+  "description": "Live U.S. Federal Contracts, Grants, Agency Spending, and Top GovCon Contractors from api.usaspending.gov. Hosted keyless MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/usaspending-federal-contracts-grants-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/usaspending-federal-contracts-grants-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/",
+  "bin": {
+    "usaspending-federal-contracts-grants-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test",
+    "start": "node dist/stdio.js",
+    "deploy": "npx wrangler@4 deploy",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "usaspending",
+    "govcon",
+    "federal-contracts",
+    "grants",
+    "procurement",
+    "naics",
+    "cloudflare-workers"
+  ]
+}
